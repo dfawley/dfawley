@@ -7,8 +7,6 @@
   </picture>
 </a>
 
-# Hi, I'm Doug
-
 **Software Engineer @ Google · Lead for gRPC-Rust 🦀**
 
 [![Google](https://img.shields.io/badge/Google-4285F4?style=flat&logo=google&logoColor=white)](https://about.google)
@@ -40,15 +38,31 @@
 ### Projects
 
 <p>
-  <a href="https://github.com/grpc/grpc-rust"><img src="https://github-readme-stats.vercel.app/api/pin/?username=grpc&repo=grpc-rust&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/grpc/grpc-go"><img src="https://github-readme-stats.vercel.app/api/pin/?username=grpc&repo=grpc-go&theme=tokyonight&hide_border=true" /></a>
+  <a href="https://github.com/grpc/grpc-rust">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=grpc&repo=grpc-rust&theme=tokyonight&hide_border=true" />
+      <img alt="grpc-rust" src="https://github-readme-stats.vercel.app/api/pin/?username=grpc&repo=grpc-rust&theme=default&hide_border=true" />
+    </picture>
+  </a>
+  <a href="https://github.com/grpc/grpc-go">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=grpc&repo=grpc-go&theme=tokyonight&hide_border=true" />
+      <img alt="grpc-go" src="https://github-readme-stats.vercel.app/api/pin/?username=grpc&repo=grpc-go&theme=default&hide_border=true" />
+    </picture>
+  </a>
 </p>
 
 ### Stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dfawley&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://streak-stats.demolab.com?user=dfawley&theme=tokyonight&hide_border=true" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=dfawley&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&theme=tokyonight&hide_border=true" />
+    <img alt="GitHub stats" height="165" src="https://github-readme-stats.vercel.app/api?username=dfawley&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&theme=default&hide_border=true" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=dfawley&theme=tokyonight&hide_border=true" />
+    <img alt="GitHub streak" height="165" src="https://streak-stats.demolab.com?user=dfawley&theme=default&hide_border=true" />
+  </picture>
 </p>
 
 ---
